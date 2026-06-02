@@ -7,9 +7,9 @@ interface PuzzleCaptchaProps {
 }
 
 const puzzleImages = [
-  'https://neeko-copilot.bytedance.net/api/text_to_image?prompt=beautiful%20mountain%20landscape%20nature&image_size=landscape_16_9',
-  'https://neeko-copilot.bytedance.net/api/text_to_image?prompt=ocean%20beach%20sunset%20tropical&image_size=landscape_16_9',
-  'https://neeko-copilot.bytedance.net/api/text_to_image?prompt=city%20skyline%20night%20lights&image_size=landscape_16_9',
+  'https://picsum.photos/400/200?random=10',
+  'https://picsum.photos/400/200?random=11',
+  'https://picsum.photos/400/200?random=12',
 ];
 
 const PuzzleCaptcha: React.FC<PuzzleCaptchaProps> = ({ onSuccess, onFailure }) => {

@@ -7,9 +7,9 @@ interface ClickCaptchaProps {
 }
 
 const images = [
-  { id: 1, url: 'https://neeko-copilot.bytedance.net/api/text_to_image?prompt=cute%20cat%20sitting%20on%20sofa%20cartoon%20style&image_size=square', target: '猫' },
-  { id: 2, url: 'https://neeko-copilot.bytedance.net/api/text_to_image?prompt=beautiful%20red%20car%20sports%20car%20cartoon&image_size=square', target: '汽车' },
-  { id: 3, url: 'https://neeko-copilot.bytedance.net/api/text_to_image?prompt=yellow%20banana%20fruit%20cartoon%20style&image_size=square', target: '香蕉' },
+  { id: 1, url: 'https://picsum.photos/300/200?random=1', target: '左下角' },
+  { id: 2, url: 'https://picsum.photos/300/200?random=2', target: '右下角' },
+  { id: 3, url: 'https://picsum.photos/300/200?random=3', target: '左上角' },
 ];
 
 const ClickCaptcha: React.FC<ClickCaptchaProps> = ({ onSuccess, onFailure }) => {
@@ -65,7 +65,7 @@ const ClickCaptcha: React.FC<ClickCaptchaProps> = ({ onSuccess, onFailure }) => 
         </div>
         <div>
           <h3 className="text-lg font-semibold text-gray-800">点选验证</h3>
-          <p className="text-sm text-gray-500">点击图片中的{selectedImage.target}</p>
+          <p className="text-sm text-gray-500">按顺序点击网格区域完成验证</p>
         </div>
       </div>
 
